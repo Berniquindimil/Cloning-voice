@@ -1,0 +1,22 @@
+# Core dependencies
+torch>=2.0.0
+torchaudio>=2.0.0
+numpy<2.0.0
+pandas>=1.5.0
+
+# TTS models
+coqui-tts>=0.27.2
+transformers>=4.30.0
+
+# Audio processing
+librosa>=0.10.0
+soundfile>=0.12.0
+scipy>=1.10.0
+
+# Voice similarity measurement
+speechbrain>=0.5.0
+
+# Utilities
+tqdm
+PyYAML
+matplotlib
