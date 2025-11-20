@@ -1,0 +1,10 @@
+.cache/
+pretrained_models/
+results/
+.DS_Store
+*.pyc
+__pycache__/
+.vscode/
+.venv/
+*.ckpt
+*.pth
